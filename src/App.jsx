@@ -1,18 +1,17 @@
 import { LanguageProvider } from './i18n/LanguageProvider.jsx'
-import { useLanguage } from './i18n/LanguageContext.js'
 import Header from './components/Header.jsx'
 import Hero from './components/Hero.jsx'
+import Work from './components/Work.jsx'
 
 function Page() {
-  const { t } = useLanguage()
-
   return (
     <>
       <Header />
       <main>
         <Hero />
-        {/* Placeholder: the work section will be built in a later step */}
-        <section id="work" aria-label={t.work.label}></section>
+        <section id="work" aria-labelledby="work-title">
+          <Work />
+        </section>
       </main>
     </>
   )

@@ -3,8 +3,14 @@
     "name": "Fabiana Resstel",
     "languageToggleLabel": "Choose language",
     "languages": {
-      "en": { "short": "EN", "label": "English" },
-      "pt": { "short": "PT", "label": "Português" }
+      "en": {
+        "short": "EN",
+        "label": "English"
+      },
+      "pt": {
+        "short": "PT",
+        "label": "Português"
+      }
     }
   },
   "hero": {
@@ -20,6 +26,24 @@
     "whatsappMessage": "Hi Fabiana! I'd like a website for my business."
   },
   "work": {
-    "label": "My work"
+    "title": "My work",
+    "intro": "Real sites for real small businesses.",
+    "viewLive": "View live site →",
+    "newTab": "(opens in a new tab)",
+    "projects": {
+      "poucas": {
+        "name": "Poucas I Boas Bolsas",
+        "label": "Online store",
+        "problem": "A handmade bag artist needed to sell beyond Instagram DMs. Now customers browse every bag and pay by credit card through a secure PagBank/Ton link or with a Pix QR code, with no monthly fee.",
+        "alt": "Poucas I Boas Bolsas online store on a phone"
+      },
+      "araguaya": {
+        "name": "Restaurante Estação Araguaya",
+        "label": "WhatsApp ordering",
+        "problem": "A family restaurant was taking lunch orders one by one. Now customers pick their meal on the site and send the order straight to WhatsApp.",
+        "alt": "Restaurante Estação Araguaya ordering page on a phone"
+      }
+    },
+    "instagramNewTab": "Instagram (opens in a new tab)"
   }
 }

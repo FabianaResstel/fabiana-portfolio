@@ -3,8 +3,14 @@
     "name": "Fabiana Resstel",
     "languageToggleLabel": "Escolher idioma",
     "languages": {
-      "en": { "short": "EN", "label": "English" },
-      "pt": { "short": "PT", "label": "Português" }
+      "en": {
+        "short": "EN",
+        "label": "English"
+      },
+      "pt": {
+        "short": "PT",
+        "label": "Português"
+      }
     }
   },
   "hero": {
@@ -20,6 +26,24 @@
     "whatsappMessage": "Oi Fabiana! Quero um site para o meu negócio."
   },
   "work": {
-    "label": "Meus trabalhos"
+    "title": "Meus trabalhos",
+    "intro": "Sites reais para pequenos negócios de verdade.",
+    "viewLive": "Ver site no ar →",
+    "newTab": "(abre em uma nova aba)",
+    "projects": {
+      "poucas": {
+        "name": "Poucas I Boas Bolsas",
+        "label": "Loja online",
+        "problem": "Uma artesã de bolsas precisava vender além das mensagens no Instagram. Agora as clientes veem todas as bolsas e pagam com cartão de crédito por link seguro PagBank/Ton ou QR Code do Pix, sem mensalidade.",
+        "alt": "Loja online Poucas I Boas Bolsas em um celular"
+      },
+      "araguaya": {
+        "name": "Restaurante Estação Araguaya",
+        "label": "Pedidos pelo WhatsApp",
+        "problem": "Um restaurante de família anotava os pedidos de marmitex um por um. Agora o cliente escolhe a refeição no site e envia o pedido direto pelo WhatsApp.",
+        "alt": "Página de pedidos do Restaurante Estação Araguaya em um celular"
+      }
+    },
+    "instagramNewTab": "Instagram (abre em uma nova aba)"
   }
 }
