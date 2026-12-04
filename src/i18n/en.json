@@ -98,7 +98,16 @@
   "about": {
     "title": "Hi, I'm Fabiana",
     "role": "Web designer & developer",
-    "text": "I create websites and apps for small businesses and makers, from design to code. Starting from scratch? I'll design the whole look for you. Already have a logo, colors or a ready design? I'll bring it to life just the way you imagined. You talk to me directly on WhatsApp, from the first idea to launch day.",
+    "text": "I create websites and apps for small businesses and makers, from design to code. Starting from scratch? I'll design the whole look for you. Already have a logo, colors or a ready design? I'll bring it to life just the way you imagined. You talk to me directly on WhatsApp or by DM on Instagram, from the first idea to launch day.",
     "photoAlt": "Fabiana Resstel, web developer"
+  },
+  "contact": {
+    "title": "Ready to start?",
+    "text": "Tell me a little about your business and what you need. I'll reply with ideas and a clear price.",
+    "whatsappButton": "Message me on WhatsApp",
+    "whatsappMessage": "Hi Fabiana! I'd like to talk about a website for my business.",
+    "whatsappNewTab": "(opens WhatsApp in a new tab)",
+    "email": "Email me",
+    "instagramNewTab": "on Instagram (opens in a new tab)"
   }
 }

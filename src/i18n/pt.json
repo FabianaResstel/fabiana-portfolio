@@ -98,7 +98,16 @@
   "about": {
     "title": "Oi, eu sou a Fabiana",
     "role": "Web designer e desenvolvedora",
-    "text": "Faço sites e apps para pequenos negócios e artesãos, do design ao código. Está começando do zero? Eu crio todo o visual para você. Já tem logo, cores ou um layout pronto? Eu transformo em site do jeitinho que você imaginou. Você fala direto comigo pelo WhatsApp, da primeira ideia até o site no ar.",
+    "text": "Faço sites e apps para pequenos negócios e artesãos, do design ao código. Está começando do zero? Eu crio todo o visual para você. Já tem logo, cores ou um layout pronto? Eu transformo em site do jeitinho que você imaginou. Você fala direto comigo pelo WhatsApp ou por DM no Instagram, da primeira ideia até o site no ar.",
     "photoAlt": "Fabiana Resstel, desenvolvedora web"
+  },
+  "contact": {
+    "title": "Vamos começar?",
+    "text": "Me conta um pouco sobre o seu negócio e o que você precisa. Eu respondo com ideias e um preço claro.",
+    "whatsappButton": "Me chama no WhatsApp",
+    "whatsappMessage": "Oi Fabiana! Quero conversar sobre um site para o meu negócio.",
+    "whatsappNewTab": "(abre o WhatsApp em uma nova aba)",
+    "email": "Mande um e-mail",
+    "instagramNewTab": "no Instagram (abre em uma nova aba)"
   }
 }
