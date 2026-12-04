@@ -1,12 +1,11 @@
 {
   "seo": {
     "title": "Fabiana Resstel | Sites e apps para pequenos negócios e artesãos",
-    "description": "Desenvolvedora brasileira que cria sites, páginas de pedido pelo WhatsApp e lojas online para pequenos negócios e artesãos. R$0 por mês de hospedagem.",
+    "description": "Web designer e desenvolvedora que cria sites, páginas de pedido pelo WhatsApp e lojas online para pequenos negócios e artesãos. R$0 por mês de hospedagem.",
     "ogLocale": "pt_BR",
     "ogImageAlt": "Fabiana Resstel, sites e apps para pequenos negócios e artesãos",
-    "jobTitle": "Desenvolvedora web",
+    "jobTitle": "Web designer e desenvolvedora",
     "business": "Handmade Apps Co.",
-    "nationality": "Brasil",
     "areaServed": [
       "Brasil",
       "Estados Unidos",
@@ -95,5 +94,11 @@
         "price": "R$ 2.200"
       }
     ]
+  },
+  "about": {
+    "title": "Oi, eu sou a Fabiana",
+    "role": "Web designer e desenvolvedora",
+    "text": "Faço sites e apps para pequenos negócios e artesãos, do design ao código. Está começando do zero? Eu crio todo o visual para você. Já tem logo, cores ou um layout pronto? Eu transformo em site do jeitinho que você imaginou. Você fala direto comigo pelo WhatsApp, da primeira ideia até o site no ar.",
+    "photoAlt": "Fabiana Resstel, desenvolvedora web"
   }
 }

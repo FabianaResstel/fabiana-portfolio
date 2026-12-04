@@ -3,6 +3,7 @@ import Header from './components/Header.jsx'
 import Hero from './components/Hero.jsx'
 import Work from './components/Work.jsx'
 import Services from './components/Services.jsx'
+import About from './components/About.jsx'
 
 function Page() {
   return (
@@ -15,6 +16,9 @@ function Page() {
         </section>
         <section id="services" aria-labelledby="services-title">
           <Services />
+        </section>
+        <section id="about" aria-labelledby="about-title">
+          <About />
         </section>
       </main>
     </>

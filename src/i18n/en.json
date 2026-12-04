@@ -1,12 +1,11 @@
 {
   "seo": {
     "title": "Fabiana Resstel | Websites & apps for small businesses and makers",
-    "description": "Brazilian web developer building websites, WhatsApp ordering pages and online stores for small businesses and makers. $0/month hosting.",
+    "description": "Web designer & developer building websites, WhatsApp ordering pages and online stores for small businesses and makers. $0/month hosting.",
     "ogLocale": "en_US",
     "ogImageAlt": "Fabiana Resstel, websites and apps for small businesses and makers",
-    "jobTitle": "Web developer",
+    "jobTitle": "Web designer & developer",
     "business": "Handmade Apps Co.",
-    "nationality": "Brazil",
     "areaServed": [
       "Brazil",
       "United States",
@@ -95,5 +94,11 @@
         "price": "$1,100"
       }
     ]
+  },
+  "about": {
+    "title": "Hi, I'm Fabiana",
+    "role": "Web designer & developer",
+    "text": "I create websites and apps for small businesses and makers, from design to code. Starting from scratch? I'll design the whole look for you. Already have a logo, colors or a ready design? I'll bring it to life just the way you imagined. You talk to me directly on WhatsApp, from the first idea to launch day.",
+    "photoAlt": "Fabiana Resstel, web developer"
   }
 }

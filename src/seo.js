@@ -36,7 +36,6 @@ export function structuredData(language) {
         name: t.header.name,
         jobTitle: t.seo.jobTitle,
         url,
-        nationality: { '@type': 'Country', name: t.seo.nationality },
         knowsLanguage: LANGUAGES.map((code) => htmlLang[code]),
         worksFor: { '@id': businessId },
       },
