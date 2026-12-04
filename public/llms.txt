@@ -1,0 +1,22 @@
+# Fabiana Resstel
+
+> Brazilian web developer (Handmade Apps Co.) building websites, WhatsApp ordering pages and online stores for small businesses and makers in Brazil, the United States and worldwide. Sites run on free hosting: $0/month (R$0 por mês). Works in English and Brazilian Portuguese.
+
+## Services ("from" prices)
+
+- Showcase page: photos, menu or products, plus a WhatsApp button. From $175 / R$ 350.
+- WhatsApp ordering: customers choose on the site and the order arrives on WhatsApp. From $350 / R$ 700.
+- Store with payment links: show products and get paid by card (or Pix in Brazil) through a secure link. From $700 / R$ 1.400.
+- Full online store: cart, checkout and payments, $0/month hosting. From $1,100 / R$ 2.200.
+
+Final price depends on what the business needs. Stores only pay small payment fees per sale.
+
+## Projects
+
+- [Poucas I Boas Bolsas](https://poucas-i-boas.netlify.app/): online store for a handmade bag artist. Customers pay by credit card through a secure PagBank/Ton link or with a Pix QR code, with no monthly fee.
+- [Restaurante Estação Araguaya](https://restaurante-estacao-araguaya.netlify.app/): WhatsApp ordering page for a family restaurant. Customers pick their meal on the site and send the order straight to WhatsApp.
+
+## Site
+
+- [English](https://fabianaresstel.is-a.dev/)
+- [Português (Brasil)](https://fabianaresstel.is-a.dev/pt/)

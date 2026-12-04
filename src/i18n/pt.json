@@ -1,4 +1,19 @@
 {
+  "seo": {
+    "title": "Fabiana Resstel | Sites e apps para pequenos negócios e artesãos",
+    "description": "Desenvolvedora brasileira que cria sites, páginas de pedido pelo WhatsApp e lojas online para pequenos negócios e artesãos. R$0 por mês de hospedagem.",
+    "ogLocale": "pt_BR",
+    "ogImageAlt": "Fabiana Resstel, sites e apps para pequenos negócios e artesãos",
+    "jobTitle": "Desenvolvedora web",
+    "business": "Handmade Apps Co.",
+    "nationality": "Brasil",
+    "areaServed": [
+      "Brasil",
+      "Estados Unidos",
+      "Mundo todo"
+    ],
+    "currency": "BRL"
+  },
   "header": {
     "name": "Fabiana Resstel",
     "languageToggleLabel": "Escolher idioma",

@@ -3,7 +3,53 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Fabiana Resstel | Websites & apps for small businesses</title>
+    <script>
+      // Language redirects. Runs before the page shows, so there's no flash.
+      // "/" = English, "/pt/" = Portuguese.
+      (function () {
+        var store = null
+        try { store = window.localStorage } catch (e) {}
+        function getSaved() { try { return store && store.getItem('lang') } catch (e) { return null } }
+        function save(lang) { try { store && store.setItem('lang', lang) } catch (e) {} }
+
+        var path = location.pathname
+        var isPt = /^\/pt(\/|$)/.test(path)
+        var params = new URLSearchParams(location.search)
+        var wanted = params.get('lang')
+
+        function goTo(target) {
+          params.delete('lang')
+          var query = params.toString()
+          location.replace(target + (query ? '?' + query : '') + location.hash)
+        }
+
+        // 1. ?lang=pt or ?lang=en: an explicit choice, so remember it and go there
+        if (wanted === 'pt' || wanted === 'en') {
+          save(wanted)
+          if (wanted === 'pt' && !isPt) return goTo('/pt/')
+          if (wanted === 'en' && isPt) return goTo('/')
+          params.delete('lang')
+          var rest = params.toString()
+          history.replaceState(null, '', path + (rest ? '?' + rest : '') + location.hash)
+          return
+        }
+
+        // 2. First visit to "/" from a Portuguese browser: go to "/pt/" (never for bots)
+        var isBot = navigator.webdriver ||
+          /bot|crawl|spider|slurp|preview|facebookexternalhit|lighthouse|headless|gpt|claude|perplexity|google-extended/i.test(navigator.userAgent)
+        if (!getSaved() && !isBot && path === '/') {
+          var browserLang = (navigator.languages && navigator.languages[0]) || navigator.language || ''
+          if (/^pt/i.test(browserLang)) {
+            save('pt')
+            return goTo('/pt/')
+          }
+        }
+
+        // 3. Remember the page they're on, so auto-detect only happens once
+        if (!getSaved() && !isBot) save(isPt ? 'pt' : 'en')
+      })()
+    </script>
+    <!--app-head-->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -12,7 +58,7 @@
     />
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!--app-html--></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

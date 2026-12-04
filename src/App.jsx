@@ -21,9 +21,9 @@ function Page() {
   )
 }
 
-function App() {
+function App({ language }) {
   return (
-    <LanguageProvider>
+    <LanguageProvider language={language}>
       <Page />
     </LanguageProvider>
   )

@@ -1,6 +1,6 @@
 import { createContext, useContext } from 'react'
 
-// Holds the current language ("en" or "pt"), the text for it, and a way to switch.
+// Holds the current language ("en" or "pt") and the text for it.
 export const LanguageContext = createContext(null)
 
 export function useLanguage() {

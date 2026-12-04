@@ -21,6 +21,10 @@
 }
 
 .lang-toggle__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
   min-width: 44px;
   min-height: 44px;
   padding: 0 0.5rem;
