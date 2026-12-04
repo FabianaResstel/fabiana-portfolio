@@ -1,0 +1,13 @@
+/* Design tokens. Rule: never use green anywhere on this site. */
+:root {
+  --color-bg: #FBF6EF;
+  --color-primary: #C8553D;
+  --color-text: #2E1F1A;
+  --color-text-soft: #5A4840;
+  --color-accent: #E9B44C;
+  --color-card: #FFFFFF;
+  --color-border: #EADFD3;
+  --color-placeholder: #F1E4D6;
+  --font-heading: "Fraunces", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
