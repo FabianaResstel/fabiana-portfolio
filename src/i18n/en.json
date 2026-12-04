@@ -45,5 +45,40 @@
       }
     },
     "instagramNewTab": "Instagram (opens in a new tab)"
+  },
+  "services": {
+    "title": "Services & prices",
+    "intro": "Simple packages, clear prices. Every site runs on free hosting: $0/month.",
+    "from": "from",
+    "button": "I want this",
+    "newTab": "(opens WhatsApp in a new tab)",
+    "whatsappMessage": "Hi Fabiana! I'm interested in the {package} package.",
+    "note": "Final price depends on what your business needs. Store fees are only charged per sale.",
+    "packages": [
+      {
+        "id": "showcase",
+        "name": "Showcase page",
+        "description": "Photos, menu or products, plus a WhatsApp button.",
+        "price": "$175"
+      },
+      {
+        "id": "ordering",
+        "name": "WhatsApp ordering",
+        "description": "Customers choose on your site and the order arrives on your WhatsApp.",
+        "price": "$350"
+      },
+      {
+        "id": "payment-links",
+        "name": "Store with payment links",
+        "description": "Show your products and get paid by card through a secure link.",
+        "price": "$700"
+      },
+      {
+        "id": "full-store",
+        "name": "Full online store",
+        "description": "Cart, checkout and payments, $0/month.",
+        "price": "$1,100"
+      }
+    ]
   }
 }

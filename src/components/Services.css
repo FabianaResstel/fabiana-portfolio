@@ -1,0 +1,132 @@
+#services {
+  scroll-margin-top: 1rem;
+}
+
+.services {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+.services__title {
+  font-size: 2rem;
+  text-align: center;
+}
+
+.services__intro {
+  text-align: center;
+  margin: 0.5rem 0 2rem;
+}
+
+/* 2x2 on phones; rows stretch so cards in a row share the same height */
+.services__list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 16px;
+  padding: 1rem 0.875rem;
+}
+
+.service-card__name {
+  font-size: 1.0625rem;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+.service-card__description {
+  color: var(--color-text-soft);
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  margin: 0.5rem 0 0.75rem;
+}
+
+.service-card__price {
+  display: flex;
+  flex-direction: column;
+  margin-top: auto;
+}
+
+.service-card__from {
+  font-size: 0.75rem;
+  color: var(--color-text-soft);
+}
+
+.service-card__amount {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  color: var(--color-text);
+  white-space: nowrap;
+}
+
+.service-card__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin-top: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--color-primary);
+  border-radius: 999px;
+  color: var(--color-primary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-align: center;
+  text-decoration: none;
+}
+
+.service-card__button:hover {
+  background: var(--color-bg);
+}
+
+.service-card__button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.services__note {
+  max-width: 40rem;
+  margin: 1.5rem auto 0;
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--color-text-soft);
+}
+
+@media (min-width: 768px) {
+  .services__title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .services__list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .service-card {
+    padding: 1.25rem;
+  }
+
+  .service-card__name {
+    font-size: 1.25rem;
+  }
+
+  .service-card__description {
+    font-size: 0.875rem;
+  }
+
+  .service-card__amount {
+    font-size: 1.75rem;
+  }
+}

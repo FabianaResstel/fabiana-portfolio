@@ -45,5 +45,40 @@
       }
     },
     "instagramNewTab": "Instagram (abre em uma nova aba)"
+  },
+  "services": {
+    "title": "Serviços e preços",
+    "intro": "Pacotes simples, preços claros. Todo site fica em hospedagem gratuita: R$0 por mês.",
+    "from": "a partir de",
+    "button": "Quero este",
+    "newTab": "(abre o WhatsApp em uma nova aba)",
+    "whatsappMessage": "Oi Fabiana! Tenho interesse no pacote {package}.",
+    "note": "O preço final depende do que o seu negócio precisa. Lojas pagam taxas só por venda. Pagamentos para minha conta nos EUA têm IOF.",
+    "packages": [
+      {
+        "id": "showcase",
+        "name": "Página vitrine",
+        "description": "Fotos, cardápio ou produtos, com botão de WhatsApp.",
+        "price": "R$ 350"
+      },
+      {
+        "id": "ordering",
+        "name": "Pedidos pelo WhatsApp",
+        "description": "O cliente escolhe no site e o pedido chega no seu WhatsApp.",
+        "price": "R$ 700"
+      },
+      {
+        "id": "payment-links",
+        "name": "Loja com link de pagamento",
+        "description": "Mostre seus produtos e receba por cartão ou Pix com link seguro.",
+        "price": "R$ 1.400"
+      },
+      {
+        "id": "full-store",
+        "name": "Loja online completa",
+        "description": "Carrinho, checkout e pagamentos, R$0 por mês.",
+        "price": "R$ 2.200"
+      }
+    ]
   }
 }
