@@ -1,0 +1,25 @@
+{
+  "header": {
+    "name": "Fabiana Resstel",
+    "languageToggleLabel": "Choose language",
+    "languages": {
+      "en": { "short": "EN", "label": "English" },
+      "pt": { "short": "PT", "label": "Português" }
+    }
+  },
+  "hero": {
+    "byline": "by Handmade Apps Co.",
+    "headline": "Websites & apps for small businesses and makers",
+    "pill": "$0/month to keep your site online",
+    "howButton": "How?",
+    "howNote": "You pay once for the build. Your site runs on free hosting, so there's no monthly bill to keep it online. Stores only pay small fees per sale (like Pix 0.99%). Payments run through trusted providers like Stripe, Square or Nuvemshop. If your business grows past the free plan, I'll help you upgrade.",
+    "subline": "Your site, ready to share on Instagram and WhatsApp.",
+    "cta": "Let's build something together",
+    "ctaNewTab": "(opens WhatsApp in a new tab)",
+    "seeWork": "See my work",
+    "whatsappMessage": "Hi Fabiana! I'd like a website for my business."
+  },
+  "work": {
+    "label": "My work"
+  }
+}
