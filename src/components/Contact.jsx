@@ -1,5 +1,5 @@
 import { useLanguage } from '../i18n/LanguageContext.js'
-import { whatsappLink, contactEmail, instagramHandle } from '../config.js'
+import { whatsappLink, contactEmail, instagramHandles, instagramUrl } from '../config.js'
 import './Contact.css'
 
 // Simple chat-bubble-with-phone icon; uses currentColor, so it follows the button text color.
@@ -21,9 +21,30 @@ function WhatsAppIcon() {
   )
 }
 
+// Small outline icons for the email and Instagram links; currentColor follows the link color.
+function EmailIcon() {
+  return (
+    <svg className="contact__link-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+      <rect x="3" y="5" width="18" height="14" rx="2.5" fill="none" stroke="currentColor" strokeWidth="1.8" />
+      <path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
+  )
+}
+
+function InstagramIcon() {
+  return (
+    <svg className="contact__link-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">
+      <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" strokeWidth="1.8" />
+      <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" strokeWidth="1.8" />
+      <circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" />
+    </svg>
+  )
+}
+
 function Contact() {
-  const { t } = useLanguage()
+  const { t, language } = useLanguage()
   const c = t.contact
+  const instagramHandle = instagramHandles[language]
 
   return (
     <div className="contact">
@@ -43,15 +64,17 @@ function Contact() {
 
       <p className="contact__links">
         <a className="contact__link" href={`mailto:${contactEmail}`}>
+          <EmailIcon />
           {c.email}
         </a>
         <span className="contact__dot" aria-hidden="true">·</span>
         <a
           className="contact__link"
-          href={`https://instagram.com/${instagramHandle}`}
+          href={instagramUrl(instagramHandle)}
           target="_blank"
           rel="noopener noreferrer"
         >
+          <InstagramIcon />
           @{instagramHandle}
           <span className="visually-hidden"> {c.instagramNewTab}</span>
         </a>

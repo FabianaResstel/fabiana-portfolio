@@ -60,6 +60,7 @@
 .contact__link {
   display: inline-flex;
   align-items: center;
+  gap: 0.375rem;
   min-height: 44px;
   padding: 0 0.75rem;
   color: var(--color-primary);
@@ -67,6 +68,10 @@
   font-weight: 500;
   text-decoration: none;
   text-underline-offset: 3px;
+}
+
+.contact__link-icon {
+  flex-shrink: 0;
 }
 
 .contact__link:hover {
