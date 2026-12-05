@@ -16,6 +16,13 @@ Final price depends on what the business needs. Stores only pay small payment fe
 - [Poucas I Boas Bolsas](https://poucas-i-boas.netlify.app/): online store for a handmade bag artist. Customers pay by credit card through a secure PagBank/Ton link or with a Pix QR code, with no monthly fee.
 - [Restaurante Estação Araguaya](https://restaurante-estacao-araguaya.netlify.app/): WhatsApp ordering page for a family restaurant. Customers pick their meal on the site and send the order straight to WhatsApp.
 
+## Concept projects
+
+Self-initiated concept work, not built for clients. Designed and built by Fabiana with real local info.
+
+- [La Paz Hostel](https://fabianaresstel-lapazhostel.netlify.app/) (concept): hostel website in three languages (English, Spanish and Portuguese) with rooms, a booking calculator and real tips on what to do and where to eat in La Paz, Bolivia.
+- [Vitória Travel Guide](https://fabianaresstel-travel-website.netlify.app/) (concept): travel guide to Vitória, Espírito Santo, Brazil, with real restaurant picks on Google Maps, city maps and the story behind its nickname, "Cidade Sol".
+
 ## Site
 
 - [English](https://fabianaresstel.is-a.dev/)

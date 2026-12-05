@@ -40,7 +40,7 @@
     "whatsappMessage": "Oi Fabiana! Quero um site para o meu negócio."
   },
   "work": {
-    "title": "Meus trabalhos",
+    "title": "Projetos para clientes",
     "intro": "Sites reais para pequenos negócios de verdade.",
     "viewLive": "Ver site no ar →",
     "newTab": "(abre em uma nova aba)",
@@ -58,7 +58,26 @@
         "alt": "Página de pedidos do Restaurante Estação Araguaya em um celular"
       }
     },
-    "instagramNewTab": "Instagram (abre em uma nova aba)"
+    "instagramNewTab": "Instagram (abre em uma nova aba)",
+    "concept": {
+      "title": "Projetos autorais",
+      "intro": "Projetos que criei por conta própria, com informações reais de cada lugar.",
+      "tag": "Projeto autoral",
+      "projects": {
+        "lapaz": {
+          "name": "La Paz Hostel",
+          "label": "Site para hostel",
+          "problem": "Site de hostel em três idiomas (português, inglês e espanhol) com quartos, calculadora de reserva e dicas reais do que fazer e onde comer em La Paz, na Bolívia.",
+          "alt": "Site do La Paz Hostel em um celular"
+        },
+        "vitoria": {
+          "name": "Vitória Travel Guide",
+          "label": "Guia de viagem",
+          "problem": "Um guia de viagem de Vitória (ES) com restaurantes reais no Google Maps, mapas da cidade e a história do apelido \"Cidade Sol\".",
+          "alt": "Site do Vitória Travel Guide em um celular"
+        }
+      }
+    }
   },
   "services": {
     "title": "Serviços e preços",

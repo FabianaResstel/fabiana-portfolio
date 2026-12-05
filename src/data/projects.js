@@ -13,3 +13,17 @@ export const projects = [
     instagram: 'restauranteestacaoaraguaya',
   },
 ]
+
+// Concept (self-initiated) projects. Text lives in src/i18n/*.json under work.concept.projects[id].
+export const conceptProjects = [
+  {
+    id: 'lapaz',
+    image: '/images/lapaz-hostel.jpg',
+    url: 'https://fabianaresstel-lapazhostel.netlify.app/',
+  },
+  {
+    id: 'vitoria',
+    image: '/images/vitoria-travel.jpg',
+    url: 'https://fabianaresstel-travel-website.netlify.app/',
+  },
+]

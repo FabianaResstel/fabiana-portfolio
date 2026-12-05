@@ -40,7 +40,7 @@
     "whatsappMessage": "Hi Fabiana! I'd like a website for my business."
   },
   "work": {
-    "title": "My work",
+    "title": "Client work",
     "intro": "Real sites for real small businesses.",
     "viewLive": "View live site →",
     "newTab": "(opens in a new tab)",
@@ -58,7 +58,26 @@
         "alt": "Restaurante Estação Araguaya ordering page on a phone"
       }
     },
-    "instagramNewTab": "Instagram (opens in a new tab)"
+    "instagramNewTab": "Instagram (opens in a new tab)",
+    "concept": {
+      "title": "Concept projects",
+      "intro": "Projects I designed and built on my own, with real local info.",
+      "tag": "Concept",
+      "projects": {
+        "lapaz": {
+          "name": "La Paz Hostel",
+          "label": "Hostel website",
+          "problem": "A hostel site in three languages (English, Spanish and Portuguese) with rooms, a booking calculator and real tips on what to do and where to eat in La Paz, Bolivia.",
+          "alt": "La Paz Hostel website on a phone"
+        },
+        "vitoria": {
+          "name": "Vitória Travel Guide",
+          "label": "Travel guide",
+          "problem": "A travel guide to Vitória, Espírito Santo, with real restaurant picks on Google Maps, city maps and the story behind its nickname, \"Cidade Sol\".",
+          "alt": "Vitória Travel Guide website on a phone"
+        }
+      }
+    }
   },
   "services": {
     "title": "Services & prices",
