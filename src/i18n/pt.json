@@ -11,7 +11,19 @@
       "Estados Unidos",
       "Mundo todo"
     ],
-    "currency": "BRL"
+    "currency": "BRL",
+    "extras": [
+      {
+        "name": "Perfil da empresa no Google",
+        "description": "Criação do perfil da sua empresa no Google, para aparecer no Google Maps.",
+        "price": "R$150"
+      },
+      {
+        "name": "Placa com QR code",
+        "description": "Placa com QR code do seu site, pronta para imprimir e combinando com a sua marca.",
+        "price": "R$50"
+      }
+    ]
   },
   "header": {
     "name": "Fabiana Resstel",
@@ -86,7 +98,32 @@
     "button": "Quero este",
     "newTab": "(abre o WhatsApp em uma nova aba)",
     "whatsappMessage": "Oi Fabiana! Tenho interesse no pacote {package}.",
-    "note": "O preço final depende do que o seu negócio precisa. Lojas pagam taxas só por venda. Pagamentos para minha conta nos EUA têm IOF.",
+    "notes": [
+      {
+        "highlight": true,
+        "emoji": "🎬",
+        "label": "IOF? Eu compenso.",
+        "text": "Pagamento internacional tem IOF, um imposto do governo de até 3,5% (cerca de R$12 a R$77, dependendo do pacote). Por isso, todo site vem com um Reel de lançamento de presente para o seu Instagram, que vale R$300. Você sai ganhando. 😉"
+      },
+      {
+        "emoji": "🛠️",
+        "label": "E mais:",
+        "text": "30 dias de pequenos ajustes grátis depois que o site entra no ar (textos, fotos e preços)."
+      },
+      {
+        "emoji": "💛",
+        "label": "Pagamento fácil:",
+        "text": "eu te mando um link e você paga por Pix, direto no app do seu banco, ou com cartão. No Pix, o valor final em reais aparece antes de você confirmar, já com tudo incluído."
+      },
+      {
+        "text": "O preço final depende do que o seu negócio precisa. Se o seu site for uma loja, cada venda feita nele tem uma pequena taxa da empresa de pagamento, igual à da maquininha. Sem mensalidade."
+      },
+      {
+        "emoji": "➕",
+        "label": "Extras:",
+        "text": "perfil da sua empresa no Google, para aparecer no Google Maps (a partir de R$150) · placa com QR code do seu site, pronta para imprimir e combinando com a sua marca (a partir de R$50)."
+      }
+    ],
     "packages": [
       {
         "id": "showcase",

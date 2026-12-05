@@ -55,7 +55,8 @@ export function structuredData(language) {
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
           name: t.services.title,
-          itemListElement: t.services.packages.map((pkg) => ({
+          // Packages plus the add-on extras shown in the note under the cards
+          itemListElement: [...t.services.packages, ...t.seo.extras].map((pkg) => ({
             '@type': 'Offer',
             itemOffered: {
               '@type': 'Service',

@@ -11,7 +11,14 @@
       "United States",
       "Worldwide"
     ],
-    "currency": "USD"
+    "currency": "USD",
+    "extras": [
+      {
+        "name": "Google Business Profile setup",
+        "description": "Set up your business profile on Google so you show up on Google Maps.",
+        "price": "$50"
+      }
+    ]
   },
   "header": {
     "name": "Fabiana Resstel",
@@ -86,7 +93,27 @@
     "button": "I want this",
     "newTab": "(opens WhatsApp in a new tab)",
     "whatsappMessage": "Hi Fabiana! I'm interested in the {package} package.",
-    "note": "Final price depends on what your business needs. Store fees are only charged per sale.",
+    "notes": [
+      {
+        "highlight": true,
+        "emoji": "🎁",
+        "label": "Launch bonus:",
+        "text": "30 days of free small changes after your site goes live (text, photos and prices), plus a printable QR code sign for your counter, table or market stall."
+      },
+      {
+        "emoji": "💳",
+        "label": "Easy payment:",
+        "text": "I send you a secure payment link and you pay by card."
+      },
+      {
+        "text": "The final price depends on what your business needs. If your site is a store, each sale on it has a small fee from the payment company, just like a card reader. No monthly fee."
+      },
+      {
+        "emoji": "➕",
+        "label": "Extra:",
+        "text": "Google Business Profile setup, so you show up on Google Maps. From $50."
+      }
+    ],
     "packages": [
       {
         "id": "showcase",

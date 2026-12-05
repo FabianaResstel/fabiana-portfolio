@@ -33,7 +33,23 @@ function Services() {
         ))}
       </ul>
 
-      <p className="services__note">{s.note}</p>
+      <ul className="services__notes">
+        {s.notes.map((note) => (
+          <li
+            key={note.text}
+            className={`services__note${note.highlight ? ' services__note--highlight' : ''}`}
+          >
+            {note.emoji && (
+              <span className="services__note-emoji" aria-hidden="true">
+                {note.emoji}{' '}
+              </span>
+            )}
+            {note.label && <strong className="services__note-label">{note.label}</strong>}
+            {note.label && ' '}
+            {note.text}
+          </li>
+        ))}
+      </ul>
     </div>
   )
 }

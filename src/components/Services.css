@@ -94,12 +94,33 @@
   outline-offset: 3px;
 }
 
-.services__note {
+/* Small, calm notes under the cards; only the first one is tinted */
+.services__notes {
+  list-style: none;
   max-width: 40rem;
   margin: 1.5rem auto 0;
-  text-align: center;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.services__note {
   font-size: 0.875rem;
+  line-height: 1.5;
   color: var(--color-text-soft);
+}
+
+.services__note--highlight {
+  /* soft mustard tint from the accent color */
+  background: color-mix(in srgb, var(--color-accent) 18%, var(--color-bg));
+  border-radius: 12px;
+  padding: 0.75rem 0.875rem;
+}
+
+.services__note-label {
+  font-weight: 600;
+  color: var(--color-text);
 }
 
 @media (min-width: 768px) {

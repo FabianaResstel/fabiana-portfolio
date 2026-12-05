@@ -9,7 +9,17 @@
 - Store with payment links: show products and get paid by card (or Pix in Brazil) through a secure link. From $700 / R$ 1.400.
 - Full online store: cart, checkout and payments, $0/month hosting. From $1,100 / R$ 2.200.
 
-Final price depends on what the business needs. Stores only pay small payment fees per sale.
+Final price depends on what the business needs. Stores only pay a small fee from the payment company per sale, like a card reader. No monthly fee.
+
+## Payment and what's included
+
+- Clients in Brazil (prices in R$): pay through a payment link by Pix, straight from their bank app, or by card. With Pix, the final amount in reais is shown before confirming, with everything included. Every Brazilian package includes a launch Reel for the client's Instagram and 30 days of free small changes after the site goes live (text, photos and prices).
+- Clients paying in USD (English site): pay by card through a secure payment link. Every package includes a launch bonus: 30 days of free small changes after the site goes live (text, photos and prices), plus a printable QR code sign for the counter, table or market stall.
+
+## Extras
+
+- Google Business Profile setup, to show up on Google Maps. From $50 / R$ 150.
+- QR code sign linking to the site, print-ready and matching the brand. From R$ 50 (Brazilian clients).
 
 ## Projects
 
