@@ -63,13 +63,13 @@
         "name": "Poucas I Boas Bolsas",
         "label": "Online store",
         "problem": "A handmade bag artist needed to sell beyond Instagram DMs. Now customers browse every bag and pay by credit card through a secure PagBank/Ton link or with a Pix QR code, with no monthly fee.",
-        "alt": "Poucas I Boas Bolsas online store on a phone"
+        "alt": "Homepage of the Poucas I Boas Bolsas online store"
       },
       "araguaya": {
         "name": "Restaurante Estação Araguaya",
         "label": "WhatsApp ordering",
         "problem": "A family restaurant was taking lunch orders one by one. Now customers pick their meal on the site and send the order straight to WhatsApp.",
-        "alt": "Restaurante Estação Araguaya ordering page on a phone"
+        "alt": "Homepage of the Restaurante Estação Araguaya website"
       }
     },
     "instagramNewTab": "Instagram (opens in a new tab)",
@@ -82,13 +82,13 @@
           "name": "La Paz Hostel",
           "label": "Hostel website",
           "problem": "A hostel site in three languages (English, Spanish and Portuguese) with rooms, a booking calculator and real tips on what to do and where to eat in La Paz, Bolivia.",
-          "alt": "La Paz Hostel website on a phone"
+          "alt": "Homepage of the La Paz Hostel website"
         },
         "vitoria": {
           "name": "Vitória Travel Guide",
           "label": "Travel guide",
           "problem": "A travel guide to Vitória, Espírito Santo, with real restaurant picks on Google Maps, city maps and the story behind its nickname, \"Cidade Sol\".",
-          "alt": "Vitória Travel Guide website on a phone"
+          "alt": "Homepage of the Vitória Travel Guide website"
         }
       }
     }

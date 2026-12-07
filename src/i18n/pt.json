@@ -68,13 +68,13 @@
         "name": "Poucas I Boas Bolsas",
         "label": "Loja online",
         "problem": "Uma artesã de bolsas precisava vender além das mensagens no Instagram. Agora as clientes veem todas as bolsas e pagam com cartão de crédito por link seguro PagBank/Ton ou QR Code do Pix, sem mensalidade.",
-        "alt": "Loja online Poucas I Boas Bolsas em um celular"
+        "alt": "Página inicial da loja online Poucas I Boas Bolsas"
       },
       "araguaya": {
         "name": "Restaurante Estação Araguaya",
         "label": "Pedidos pelo WhatsApp",
         "problem": "Um restaurante de família anotava os pedidos de marmitex um por um. Agora o cliente escolhe a refeição no site e envia o pedido direto pelo WhatsApp.",
-        "alt": "Página de pedidos do Restaurante Estação Araguaya em um celular"
+        "alt": "Página inicial do site do Restaurante Estação Araguaya"
       }
     },
     "instagramNewTab": "Instagram (abre em uma nova aba)",
@@ -87,13 +87,13 @@
           "name": "La Paz Hostel",
           "label": "Site para hostel",
           "problem": "Site de hostel em três idiomas (português, inglês e espanhol) com quartos, calculadora de reserva e dicas reais do que fazer e onde comer em La Paz, na Bolívia.",
-          "alt": "Site do La Paz Hostel em um celular"
+          "alt": "Página inicial do site do La Paz Hostel"
         },
         "vitoria": {
           "name": "Vitória Travel Guide",
           "label": "Guia de viagem",
           "problem": "Um guia de viagem de Vitória (ES) com restaurantes reais no Google Maps, mapas da cidade e a história do apelido \"Cidade Sol\".",
-          "alt": "Site do Vitória Travel Guide em um celular"
+          "alt": "Página inicial do site do Vitória Travel Guide"
         }
       }
     }

@@ -38,12 +38,70 @@
 
 .work-card__image {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: auto;
+  aspect-ratio: 16 / 10;
   object-fit: cover;
 }
 
 .work-card__image--placeholder {
   background: var(--color-placeholder);
+}
+
+/* Browser-window mockup around each screenshot (client and concept cards).
+   Beige panel with padding on top and sides only, so the window runs off the
+   bottom edge as if the page keeps scrolling. */
+.browser-shot {
+  background: var(--color-placeholder);
+  padding: 10px 10px 0;
+  overflow: hidden;
+}
+
+.browser-shot__window {
+  background: var(--color-card);
+  border-radius: 8px 8px 0 0;
+  box-shadow: 0 4px 18px rgba(46, 31, 26, 0.14);
+  overflow: hidden;
+}
+
+.browser-shot__bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 10px;
+  background: var(--color-card);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.browser-shot__dots {
+  display: flex;
+  flex-shrink: 0;
+  gap: 5px;
+}
+
+.browser-shot__dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-primary);
+}
+
+.browser-shot__dot:nth-child(2) {
+  background: var(--color-accent);
+}
+
+.browser-shot__dot:nth-child(3) {
+  background: var(--color-text-soft);
+}
+
+.browser-shot__domain {
+  min-width: 0;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  line-height: 1.2;
+  color: var(--color-text-soft);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .work-card__body {
@@ -129,6 +187,7 @@
 
 .concept-card__image {
   width: 100%;
+  height: auto;
   aspect-ratio: 16 / 9;
   object-fit: cover;
   object-position: top;
@@ -174,6 +233,10 @@
 @media (min-width: 768px) {
   .work__title {
     font-size: 2.5rem;
+  }
+
+  .browser-shot {
+    padding: 16px 16px 0;
   }
 
   .work__subtitle {

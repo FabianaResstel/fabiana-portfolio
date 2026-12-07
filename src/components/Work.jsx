@@ -3,21 +3,41 @@ import { useLanguage } from '../i18n/LanguageContext.js'
 import { projects, conceptProjects } from '../data/projects.js'
 import './Work.css'
 
-function ProjectImage({ src, alt, className = 'work-card__image' }) {
+function ProjectImage({ src, alt, width, height, url, className = 'work-card__image' }) {
   const [hasError, setHasError] = useState(false)
+  // Each screenshot sets its own frame shape, so its capture ends at a clean break
+  const style = width && height ? { aspectRatio: `${width} / ${height}` } : undefined
 
-  if (hasError) {
-    return <div className={`${className} work-card__image--placeholder`} role="img" aria-label={alt} />
-  }
-
-  return (
+  const image = hasError ? (
+    <div className={`${className} work-card__image--placeholder`} style={style} role="img" aria-label={alt} />
+  ) : (
     <img
       className={className}
       src={src}
       alt={alt}
+      width={width}
+      height={height}
+      style={style}
       loading="lazy"
       onError={() => setHasError(true)}
     />
+  )
+
+  // Browser-window mockup on a beige panel; the window runs off the bottom edge
+  return (
+    <div className="browser-shot">
+      <div className="browser-shot__window">
+        <div className="browser-shot__bar" aria-hidden="true">
+          <span className="browser-shot__dots">
+            <span className="browser-shot__dot" />
+            <span className="browser-shot__dot" />
+            <span className="browser-shot__dot" />
+          </span>
+          <span className="browser-shot__domain">{new URL(url).hostname}</span>
+        </div>
+        {image}
+      </div>
+    </div>
   )
 }
 
@@ -34,7 +54,13 @@ function Work() {
           const text = t.work.projects[project.id]
           return (
             <li key={project.id} className="work-card">
-              <ProjectImage src={project.image} alt={text.alt} />
+              <ProjectImage
+                src={project.image}
+                alt={text.alt}
+                width={project.width}
+                height={project.height}
+                url={project.url}
+              />
               <div className="work-card__body">
                 <h3 className="work-card__name">{text.name}</h3>
                 <p className="work-card__label">{text.label}</p>
@@ -72,7 +98,14 @@ function Work() {
             const text = t.work.concept.projects[project.id]
             return (
               <li key={project.id} className="concept-card">
-                <ProjectImage src={project.image} alt={text.alt} className="concept-card__image" />
+                <ProjectImage
+                  src={project.image}
+                  alt={text.alt}
+                  width={project.width}
+                  height={project.height}
+                  url={project.url}
+                  className="concept-card__image"
+                />
                 <div className="concept-card__body">
                   <span className="concept-card__tag">{t.work.concept.tag}</span>
                   <h4 className="concept-card__name">{text.name}</h4>
