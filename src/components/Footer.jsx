@@ -18,6 +18,12 @@ function GitHubIcon() {
   )
 }
 
+// Opens the "Payment & policies" block before the normal #policies jump scrolls to it.
+function openPolicies() {
+  const details = document.querySelector('#policies details')
+  if (details) details.open = true
+}
+
 function Footer() {
   const { t } = useLanguage()
   const f = t.footer
@@ -32,7 +38,13 @@ function Footer() {
           <span className="visually-hidden"> {f.githubNewTab}</span>
         </a>
       </p>
-      <p className="footer__line footer__copyright">{f.copyright}</p>
+      <p className="footer__line footer__copyright">
+        {f.copyright}
+        <br />
+        <a className="footer__link footer__policies-link" href="#policies" onClick={openPolicies}>
+          {f.policiesLink}
+        </a>
+      </p>
     </footer>
   )
 }

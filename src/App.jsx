@@ -5,6 +5,7 @@ import Work from './components/Work.jsx'
 import Services from './components/Services.jsx'
 import About from './components/About.jsx'
 import Contact from './components/Contact.jsx'
+import Policies from './components/Policies.jsx'
 import Footer from './components/Footer.jsx'
 import StickyContactBar from './components/StickyContactBar.jsx'
 
@@ -26,6 +27,7 @@ function Page() {
         <section id="contact" aria-labelledby="contact-title">
           <Contact />
         </section>
+        <Policies />
       </main>
       <Footer />
       <StickyContactBar />

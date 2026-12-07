@@ -187,10 +187,40 @@
     "instagramButton": "Fale comigo no Instagram",
     "instagramNewTab": "(abre o Instagram em uma nova aba)"
   },
+  "policies": {
+    "summary": "Pagamento e políticas",
+    "items": [
+      {
+        "title": "Como pagar",
+        "text": "Pix ou cartão, sempre à vista, por um link seguro (no cartão não dá para parcelar). Se preferir, você pode dividir o valor em 3 etapas: 1/3 para começar, 1/3 quando aprovar o design e 1/3 antes de o site ir ao ar. O trabalho começa depois do primeiro pagamento, e o site vai ao ar depois do último."
+      },
+      {
+        "title": "Reembolso",
+        "text": "Se você desistir antes de o trabalho começar, eu devolvo tudo. Depois que o trabalho começa, o primeiro pagamento não é devolvido, porque cobre o tempo de criação do design. Se, por qualquer motivo, o projeto não puder ser concluído, você recebe de volta o valor das etapas que não foram entregues."
+      },
+      {
+        "title": "Cancelamento",
+        "text": "Tanto você quanto eu podemos cancelar com uma simples mensagem. Você paga só pelas etapas concluídas e fica com tudo o que já foi entregue para você."
+      },
+      {
+        "title": "Dúvidas ou problemas",
+        "text": "Fale comigo primeiro pelo WhatsApp, por DM no Instagram ou por e-mail. Respondo em até 2 dias úteis."
+      },
+      {
+        "title": "Bônus",
+        "text": "O Reel de lançamento e os outros bônus vêm com os pacotes pagos, começam a valer no dia em que o site vai ao ar e não podem ser trocados por dinheiro."
+      },
+      {
+        "title": "Privacidade",
+        "text": "Este site não tem formulários nem cookies de rastreamento. Se você entrar em contato, uso seus dados só para conversar sobre o seu projeto."
+      }
+    ]
+  },
   "footer": {
     "madeWith": "Feito à mão com carinho (e muito café) em algum lugar da América do Sul ☕",
     "githubLink": "Veja o código deste site no GitHub",
     "githubNewTab": "(abre em uma nova aba)",
+    "policiesLink": "Pagamento e políticas",
     "copyright": "© 2026 Fabiana Resstel · by Handmade Apps Co."
   }
 }

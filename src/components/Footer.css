@@ -40,3 +40,8 @@
 .footer__copyright {
   font-size: 0.8125rem;
 }
+
+.footer__policies-link {
+  min-height: 36px;
+  text-decoration: underline;
+}
