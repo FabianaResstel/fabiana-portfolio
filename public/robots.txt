@@ -23,4 +23,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://fabianaresstel.is-a.dev/sitemap.xml
+Sitemap: https://fabiana-resstel-portfolio.netlify.app/sitemap.xml

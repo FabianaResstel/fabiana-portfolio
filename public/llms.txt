@@ -48,5 +48,5 @@ Português (clientes no Brasil): WhatsApp [+1 508 523 3968](https://wa.me/150852
 
 ## Site
 
-- [English](https://fabianaresstel.is-a.dev/)
-- [Português (Brasil)](https://fabianaresstel.is-a.dev/pt/)
+- [English](https://fabiana-resstel-portfolio.netlify.app/)
+- [Português (Brasil)](https://fabiana-resstel-portfolio.netlify.app/pt/)

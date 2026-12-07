@@ -13,6 +13,7 @@ import { createRequire } from 'node:module'
 import { fileURLToPath } from 'node:url'
 import { chromium } from 'playwright'
 import sharp from 'sharp'
+import { SITE_URL } from '../src/config.js'
 
 const require = createRequire(import.meta.url)
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
@@ -42,7 +43,7 @@ const pages = [
     pill: 'R$0 por mês para manter seu site no ar',
   },
 ]
-const footer = 'fabianaresstel.is-a.dev · by Handmade Apps Co.'
+const footer = new URL(SITE_URL).hostname
 
 function dataUrl(file, type) {
   return `data:${type};base64,${fs.readFileSync(file).toString('base64')}`

@@ -1,4 +1,4 @@
-export const SITE_URL = "https://fabianaresstel.is-a.dev";
+export const SITE_URL = "https://fabiana-resstel-portfolio.netlify.app";
 
 export const WHATSAPP_NUMBER = "15085233968"; // +1 508 523 3968 (digits only for wa.me links)
 
