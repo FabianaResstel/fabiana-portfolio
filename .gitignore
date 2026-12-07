@@ -142,3 +142,8 @@ dist-ssr
 !.vscode/extensions.json
 .idea
 .DS_Store
+
+# Secrets (keep only the example file)
+.env*
+!.env.example
+.dev.vars

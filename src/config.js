@@ -10,9 +10,15 @@ export const profilePhoto = null;
 export const contactEmail = "codetravelgive@gmail.com";
 
 // Instagram handles (without the @): "/" uses the EN one, "/pt/" the PT one.
-export const instagramHandleEn = "code_travel_give";
+export const instagramHandleEn = "codetravelgive";
 export const instagramHandlePt = "code_viaje_doe";
 export const instagramHandles = { en: instagramHandleEn, pt: instagramHandlePt };
+
+// GitHub profile (only used in the JSON-LD "sameAs" list, not shown on the page).
+export const githubProfileUrl = "https://github.com/FabianaResstel";
+
+// Public page of this site's code (shown in the footer).
+export const githubRepoUrl = "https://github.com/FabianaResstel/fabiana-portfolio";
 
 export function instagramUrl(handle) {
   return `https://www.instagram.com/${handle}/`;

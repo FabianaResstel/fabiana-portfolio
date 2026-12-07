@@ -5,6 +5,7 @@ import Work from './components/Work.jsx'
 import Services from './components/Services.jsx'
 import About from './components/About.jsx'
 import Contact from './components/Contact.jsx'
+import Footer from './components/Footer.jsx'
 
 function Page() {
   return (
@@ -25,6 +26,7 @@ function Page() {
           <Contact />
         </section>
       </main>
+      <Footer />
     </>
   )
 }

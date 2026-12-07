@@ -165,5 +165,11 @@
     "whatsappNewTab": "(abre o WhatsApp em uma nova aba)",
     "email": "Mande um e-mail",
     "instagramNewTab": "no Instagram (abre em uma nova aba)"
+  },
+  "footer": {
+    "madeWith": "Feito à mão com carinho (e muito café) em algum lugar da América do Sul ☕",
+    "githubLink": "Veja o código deste site no GitHub",
+    "githubNewTab": "(abre em uma nova aba)",
+    "copyright": "© 2026 Fabiana Resstel · by Handmade Apps Co."
   }
 }
