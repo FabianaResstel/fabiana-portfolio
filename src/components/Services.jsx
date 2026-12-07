@@ -36,7 +36,7 @@ function Services() {
       <ul className="services__notes">
         {s.notes.map((note) => (
           <li
-            key={note.text}
+            key={note.label ?? note.text}
             className={`services__note${note.highlight ? ' services__note--highlight' : ''}`}
           >
             {note.emoji && (
@@ -47,6 +47,14 @@ function Services() {
             {note.label && <strong className="services__note-label">{note.label}</strong>}
             {note.label && ' '}
             {note.text}
+            {/* A note can also hold a short list, like the Extras */}
+            {note.items && (
+              <ul className="services__note-items">
+                {note.items.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            )}
           </li>
         ))}
       </ul>

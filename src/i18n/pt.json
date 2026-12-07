@@ -14,9 +14,14 @@
     "currency": "BRL",
     "extras": [
       {
-        "name": "Perfil da empresa no Google",
-        "description": "Criação do perfil da sua empresa no Google, para aparecer no Google Maps.",
-        "price": "R$150"
+        "name": "Apareça no Google",
+        "description": "Opcional: Perfil da Empresa no Google, Search Console e sitemap. Já tem perfil no Google? Colocar o link do novo site nele é sem custo.",
+        "price": "R$200"
+      },
+      {
+        "name": "Domínio próprio",
+        "description": "Opcional: já tem domínio? A conexão é sem custo. Configuração de um domínio novo (como seunegocio.com.br), mais cerca de R$40 por ano pagos direto pelo cliente ao Registro.br.",
+        "price": "R$50"
       },
       {
         "name": "Placa com QR code",
@@ -45,7 +50,7 @@
     "pill": "R$0 por mês para manter seu site no ar",
     "howButton": "Como?",
     "howNote": "Você paga uma vez pela criação. Seu site fica em uma hospedagem gratuita, então não tem mensalidade para mantê-lo no ar. Lojas pagam só pequenas taxas por venda (como Pix 0,99%). Os pagamentos passam por empresas confiáveis como Nuvemshop, Stripe ou Square. Se o seu negócio crescer além do plano gratuito, eu te ajudo a fazer o upgrade.",
-    "subline": "Seu site pronto para divulgar no Instagram e WhatsApp.",
+    "subline": "Seu próprio endereço na internet, pronto para divulgar onde você quiser.",
     "cta": "Vamos criar algo juntos",
     "ctaNewTab": "(abre o WhatsApp em uma nova aba)",
     "instagramCta": "Me chama no Instagram",
@@ -122,8 +127,12 @@
       },
       {
         "emoji": "➕",
-        "label": "Extras:",
-        "text": "perfil da sua empresa no Google, para aparecer no Google Maps (a partir de R$150) · placa com QR code do seu site, pronta para imprimir e combinando com a sua marca (a partir de R$50)."
+        "label": "Extras (opcionais):",
+        "items": [
+          "Apareça no Google: Perfil da Empresa no Google, Search Console e sitemap, a partir de R$200. Já tem perfil no Google? Eu coloco o link do seu novo site nele sem custo.",
+          "Domínio próprio (como seunegocio.com.br): já tem um? Eu conecto sem custo. Ainda não tem? Configuração a partir de R$50 + cerca de R$40 por ano, pagos direto por você ao Registro.br.",
+          "Placa com QR code do seu site, pronta para imprimir e combinando com a sua marca (a partir de R$50)"
+        ]
       }
     ],
     "packages": [

@@ -14,9 +14,14 @@
     "currency": "USD",
     "extras": [
       {
-        "name": "Google Business Profile setup",
-        "description": "Set up your business profile on Google so you show up on Google Maps.",
-        "price": "$50"
+        "name": "Get found on Google",
+        "description": "Optional: Google profile, Search Console and sitemap setup. Already have a Google profile? Adding the new site to it is free.",
+        "price": "$75"
+      },
+      {
+        "name": "Your own domain",
+        "description": "Optional: already have a domain? Connecting it is free. New domain setup (like yourbusiness.com), plus about $12/year paid directly by the client to the domain company.",
+        "price": "$25"
       }
     ]
   },
@@ -40,7 +45,7 @@
     "pill": "$0/month to keep your site online",
     "howButton": "How?",
     "howNote": "You pay once for the build. Your site runs on free hosting, so there's no monthly bill to keep it online. Stores only pay small fees per sale (like Pix 0.99%). Payments run through trusted providers like Stripe, Square or Nuvemshop. If your business grows past the free plan, I'll help you upgrade.",
-    "subline": "Your site, ready to share on Instagram and WhatsApp.",
+    "subline": "Your own place online, ready to share anywhere.",
     "cta": "Let's build something together",
     "ctaNewTab": "(opens WhatsApp in a new tab)",
     "instagramCta": "Message me on Instagram",
@@ -112,8 +117,11 @@
       },
       {
         "emoji": "➕",
-        "label": "Extra:",
-        "text": "Google Business Profile setup, so you show up on Google Maps. From $50."
+        "label": "Extras (optional):",
+        "items": [
+          "Get found on Google: Google profile, Search Console and sitemap setup, from $75. Already have a Google profile? I'll add your new site to it for free.",
+          "Your own domain (like yourbusiness.com): already have one? I'll connect it for free. Need a new one? Setup from $25 + about $12/year, paid directly by you to the domain company."
+        ]
       }
     ],
     "packages": [

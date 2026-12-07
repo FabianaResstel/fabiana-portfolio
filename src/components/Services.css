@@ -123,6 +123,15 @@
   color: var(--color-text);
 }
 
+.services__note-items {
+  margin-top: 0.25rem;
+  padding-left: 1.25rem;
+}
+
+.services__note-items li + li {
+  margin-top: 0.25rem;
+}
+
 @media (min-width: 768px) {
   .services__title {
     font-size: 2.5rem;
