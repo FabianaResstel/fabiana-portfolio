@@ -1,5 +1,5 @@
 // Builds the <head> tags and JSON-LD for each prerendered page, from the same JSON text the page uses.
-import { SITE_URL, instagramHandles, instagramUrl, githubProfileUrl } from './config.js'
+import { SITE_URL, instagramHandles, instagramUrl, githubProfileUrl, profilePhoto } from './config.js'
 import { LANGUAGES, htmlLang, languagePath } from './i18n/languages.js'
 import en from './i18n/en.json'
 import pt from './i18n/pt.json'
@@ -35,6 +35,8 @@ export function structuredData(language) {
         '@id': personId,
         name: t.header.name,
         jobTitle: t.seo.jobTitle,
+        // Absolute URL of the About photo (left out while the placeholder is used)
+        ...(profilePhoto && { image: SITE_URL + profilePhoto }),
         url,
         knowsLanguage: LANGUAGES.map((code) => htmlLang[code]),
         worksFor: { '@id': businessId },

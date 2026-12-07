@@ -2,9 +2,9 @@ export const SITE_URL = "https://fabianaresstel.is-a.dev";
 
 export const WHATSAPP_NUMBER = "15085233968"; // +1 508 523 3968 (digits only for wa.me links)
 
-// About section photo. Set to "/images/fabiana.jpg" once the photo is in public/images.
-// While null, a round "F" placeholder is shown instead.
-export const profilePhoto = null;
+// About section photo (600x600, made from the original with sharp, metadata removed).
+// Set to null to show the round "F" placeholder instead.
+export const profilePhoto = "/images/fabiana.jpg";
 
 // Contact info
 export const contactEmail = "codetravelgive@gmail.com";
