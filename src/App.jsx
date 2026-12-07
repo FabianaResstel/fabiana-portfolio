@@ -6,6 +6,7 @@ import Services from './components/Services.jsx'
 import About from './components/About.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
+import StickyContactBar from './components/StickyContactBar.jsx'
 
 function Page() {
   return (
@@ -27,6 +28,7 @@ function Page() {
         </section>
       </main>
       <Footer />
+      <StickyContactBar />
     </>
   )
 }

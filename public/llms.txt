@@ -33,6 +33,16 @@ Self-initiated concept work, not built for clients. Designed and built by Fabian
 - [La Paz Hostel](https://fabianaresstel-lapazhostel.netlify.app/) (concept): hostel website in three languages (English, Spanish and Portuguese) with rooms, a booking calculator and real tips on what to do and where to eat in La Paz, Bolivia.
 - [Vitória Travel Guide](https://fabianaresstel-travel-website.netlify.app/) (concept): travel guide to Vitória, Espírito Santo, Brazil, with real restaurant picks on Google Maps, city maps and the story behind its nickname, "Cidade Sol".
 
+## Contact
+
+English (clients outside Brazil), in order of preference:
+
+1. Instagram DM: [@codetravelgive](https://ig.me/m/codetravelgive)
+2. WhatsApp: [+1 508 523 3968](https://wa.me/15085233968)
+3. Email: codetravelgive@gmail.com
+
+Português (clientes no Brasil): WhatsApp [+1 508 523 3968](https://wa.me/15085233968), Instagram [@code_viaje_doe](https://www.instagram.com/code_viaje_doe/) ou e-mail codetravelgive@gmail.com.
+
 ## Site
 
 - [English](https://fabianaresstel.is-a.dev/)

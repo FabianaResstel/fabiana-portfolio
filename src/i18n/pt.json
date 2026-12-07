@@ -48,6 +48,8 @@
     "subline": "Seu site pronto para divulgar no Instagram e WhatsApp.",
     "cta": "Vamos criar algo juntos",
     "ctaNewTab": "(abre o WhatsApp em uma nova aba)",
+    "instagramCta": "Me chama no Instagram",
+    "instagramCtaNewTab": "(abre o Instagram em uma nova aba)",
     "seeWork": "Ver meus trabalhos",
     "whatsappMessage": "Oi Fabiana! Quero um site para o meu negócio."
   },
@@ -163,8 +165,18 @@
     "whatsappButton": "Me chama no WhatsApp",
     "whatsappMessage": "Oi Fabiana! Quero conversar sobre um site para o meu negócio.",
     "whatsappNewTab": "(abre o WhatsApp em uma nova aba)",
+    "instagramButton": "Me chama no Instagram",
+    "instagramButtonNewTab": "(abre o Instagram em uma nova aba)",
+    "whatsappLink": "WhatsApp",
+    "whatsappLinkNewTab": "(abre em uma nova aba)",
     "email": "Mande um e-mail",
     "instagramNewTab": "no Instagram (abre em uma nova aba)"
+  },
+  "stickyBar": {
+    "whatsappButton": "Fale comigo no WhatsApp",
+    "whatsappNewTab": "(abre o WhatsApp em uma nova aba)",
+    "instagramButton": "Fale comigo no Instagram",
+    "instagramNewTab": "(abre o Instagram em uma nova aba)"
   },
   "footer": {
     "madeWith": "Feito à mão com carinho (e muito café) em algum lugar da América do Sul ☕",

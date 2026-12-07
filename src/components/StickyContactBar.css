@@ -1,0 +1,79 @@
+/* Sticky contact bar (WhatsApp or Instagram): phones only. */
+.sticky-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 50;
+  padding: 0.75rem 1rem;
+  padding-bottom: calc(0.75rem + env(safe-area-inset-bottom)); /* room for the iPhone home bar */
+  background: var(--color-bg);
+  border-top: 1px solid var(--color-border); /* #EADFD3 */
+
+  /* Hidden state: pushed below the screen and not clickable */
+  transform: translateY(100%);
+  visibility: hidden;
+  transition: transform 0.3s ease, visibility 0s linear 0.3s;
+}
+
+.sticky-bar.is-visible {
+  transform: translateY(0);
+  visibility: visible;
+  transition: transform 0.3s ease, visibility 0s;
+}
+
+.sticky-bar__button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  min-height: 48px; /* comfortable tap target */
+  padding: 0.75rem 1.25rem;
+  background: var(--color-primary);
+  color: #FFFFFF;
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 1rem;
+  text-decoration: none;
+  border-radius: 999px;
+}
+
+.sticky-bar__button:hover {
+  filter: brightness(1.08);
+}
+
+.sticky-bar__button:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+}
+
+.sticky-bar__icon {
+  flex-shrink: 0;
+}
+
+/* Extra space at the bottom of the page so the bar never covers the footer.
+   The bar is about 75px tall (button + padding + border), so 80px leaves a little air, plus the iPhone home bar. */
+body {
+  padding-bottom: calc(80px + env(safe-area-inset-bottom));
+}
+
+/* Reduced motion: no slide, just show/hide. */
+@media (prefers-reduced-motion: reduce) {
+  .sticky-bar,
+  .sticky-bar.is-visible {
+    transform: none;
+    transition: none;
+  }
+}
+
+/* Tablets and computers: no bar, no extra space. */
+@media (min-width: 768px) {
+  .sticky-bar {
+    display: none;
+  }
+
+  body {
+    padding-bottom: 0;
+  }
+}

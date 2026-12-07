@@ -20,7 +20,7 @@
   color: var(--color-text-soft);
 }
 
-.contact__whatsapp {
+.contact__main {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -40,7 +40,7 @@
   transition: filter 0.2s ease;
 }
 
-.contact__whatsapp:hover {
+.contact__main:hover {
   filter: brightness(0.92);
 }
 
@@ -82,7 +82,7 @@
   color: var(--color-text-soft);
 }
 
-.contact__whatsapp:focus-visible,
+.contact__main:focus-visible,
 .contact__link:focus-visible {
   outline: 2px solid var(--color-primary);
   outline-offset: 3px;

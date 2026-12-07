@@ -1,6 +1,6 @@
 export const SITE_URL = "https://fabianaresstel.is-a.dev";
 
-export const WHATSAPP_NUMBER = "15555555555"; // placeholder: REPLACE BEFORE LAUNCH
+export const WHATSAPP_NUMBER = "15085233968"; // +1 508 523 3968 (digits only for wa.me links)
 
 // About section photo. Set to "/images/fabiana.jpg" once the photo is in public/images.
 // While null, a round "F" placeholder is shown instead.
@@ -20,6 +20,10 @@ export const githubProfileUrl = "https://github.com/FabianaResstel";
 // Public page of this site's code (shown in the footer).
 export const githubRepoUrl = "https://github.com/FabianaResstel/fabiana-portfolio";
 
+// Main contact channel per language: "whatsapp" or "instagram".
+// It decides the top-section button, the Contact main button and the sticky bar.
+export const primaryContact = { en: "instagram", pt: "whatsapp" };
+
 export function instagramUrl(handle) {
   return `https://www.instagram.com/${handle}/`;
 }
@@ -27,4 +31,17 @@ export function instagramUrl(handle) {
 // Builds a WhatsApp link like https://wa.me/NUMBER?text=ENCODED_MESSAGE
 export function whatsappLink(message) {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+}
+
+// Opens a DM chat in the Instagram app, like https://ig.me/m/HANDLE
+export function instagramDmLink(handle) {
+  return `https://ig.me/m/${handle}`;
+}
+
+// Link for the main contact button of a language.
+// For WhatsApp it uses the pre-filled message; Instagram DMs can't pre-fill text, so it's ignored there.
+export function primaryContactLink(language, whatsappMessage) {
+  return primaryContact[language] === "instagram"
+    ? instagramDmLink(instagramHandles[language])
+    : whatsappLink(whatsappMessage);
 }

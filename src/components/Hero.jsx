@@ -1,11 +1,13 @@
 import { useState } from 'react'
 import { useLanguage } from '../i18n/LanguageContext.js'
-import { whatsappLink } from '../config.js'
+import { primaryContact, primaryContactLink } from '../config.js'
+import InstagramIcon from './InstagramIcon.jsx'
 import './Hero.css'
 
 function Hero() {
-  const { t } = useLanguage()
+  const { t, language } = useLanguage()
   const [isNoteOpen, setIsNoteOpen] = useState(false)
+  const isInstagram = primaryContact[language] === 'instagram'
 
   return (
     <section className="hero">
@@ -39,12 +41,13 @@ function Hero() {
 
       <a
         className="hero__cta"
-        href={whatsappLink(t.hero.whatsappMessage)}
+        href={primaryContactLink(language, t.hero.whatsappMessage)}
         target="_blank"
         rel="noopener noreferrer"
       >
-        {t.hero.cta}
-        <span className="visually-hidden"> {t.hero.ctaNewTab}</span>
+        {isInstagram && <InstagramIcon className="hero__cta-icon" size={20} />}
+        {isInstagram ? t.hero.instagramCta : t.hero.cta}
+        <span className="visually-hidden"> {isInstagram ? t.hero.instagramCtaNewTab : t.hero.ctaNewTab}</span>
       </a>
 
       <a className="hero__see-work" href="#work">

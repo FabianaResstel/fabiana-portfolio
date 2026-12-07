@@ -43,6 +43,8 @@
     "subline": "Your site, ready to share on Instagram and WhatsApp.",
     "cta": "Let's build something together",
     "ctaNewTab": "(opens WhatsApp in a new tab)",
+    "instagramCta": "Message me on Instagram",
+    "instagramCtaNewTab": "(opens Instagram in a new tab)",
     "seeWork": "See my work",
     "whatsappMessage": "Hi Fabiana! I'd like a website for my business."
   },
@@ -144,7 +146,7 @@
   "about": {
     "title": "Hi, I'm Fabiana",
     "role": "Web designer & developer",
-    "text": "I create websites and apps for small businesses and makers, from design to code. Starting from scratch? I'll design the whole look for you. Already have a logo, colors or a ready design? I'll bring it to life just the way you imagined. You talk to me directly on WhatsApp or by DM on Instagram, from the first idea to launch day.",
+    "text": "I create websites and apps for small businesses and makers, from design to code. Starting from scratch? I'll design the whole look for you. Already have a logo, colors or a ready design? I'll bring it to life just the way you imagined. You talk to me directly by DM on Instagram or on WhatsApp, from the first idea to launch day.",
     "photoAlt": "Fabiana Resstel, web developer"
   },
   "contact": {
@@ -153,8 +155,18 @@
     "whatsappButton": "Message me on WhatsApp",
     "whatsappMessage": "Hi Fabiana! I'd like to talk about a website for my business.",
     "whatsappNewTab": "(opens WhatsApp in a new tab)",
+    "instagramButton": "Message me on Instagram",
+    "instagramButtonNewTab": "(opens Instagram in a new tab)",
+    "whatsappLink": "WhatsApp",
+    "whatsappLinkNewTab": "(opens in a new tab)",
     "email": "Email me",
     "instagramNewTab": "on Instagram (opens in a new tab)"
+  },
+  "stickyBar": {
+    "whatsappButton": "Message me on WhatsApp",
+    "whatsappNewTab": "(opens WhatsApp in a new tab)",
+    "instagramButton": "Message me on Instagram",
+    "instagramNewTab": "(opens Instagram in a new tab)"
   },
   "footer": {
     "madeWith": "Handmade with care (and lots of coffee) somewhere in South America ☕",
