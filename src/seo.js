@@ -84,7 +84,8 @@ export function structuredData(language) {
 export function renderHead(language) {
   const { seo } = texts[language]
   const url = pageUrl(language)
-  const image = `${SITE_URL}/og-image.jpg`
+  // Link-preview image in this page's language (made by "npm run og")
+  const image = `${SITE_URL}/${language === 'en' ? 'og-image.jpg' : `og-image-${language}.jpg`}`
   const other = LANGUAGES.find((code) => code !== language)
 
   // Keep "<" out of the JSON so it can't close the <script> tag early

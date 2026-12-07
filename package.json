@@ -9,6 +9,7 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "favicon": "node scripts/make-favicon.mjs",
+    "og": "node scripts/make-og.mjs",
     "screenshots": "node scripts/screenshots.mjs"
   },
   "dependencies": {
@@ -17,6 +18,7 @@
   },
   "devDependencies": {
     "@fontsource/fraunces": "^5.3.1",
+    "@fontsource/inter": "^5.3.1",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
